@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="722" viewBox="0 0 436 722" role="img" aria-labelledby="title">
+<title id="title">RCI geometry with smooth median boundaries</title>
+<rect width="436" height="722" fill="#fff"/>
+<path d="M150 0H286V299C286 332 298 348 330 348H436V383H330C308 390 299 404 299 430V527C299 562 286 577 286 612V722H150V430C150 399 137 383 106 383H0V348H106C128 341 137 326 137 300V195C137 160 150 145 150 110Z" fill="#aeaeae" stroke="#303030" stroke-width="1.5"/>
+<!-- Same island endpoints, turn pockets and openings; pixel steps replaced by curves. -->
+<!-- Separate right-turn lanes leaving the highway, outside the through lanes. -->
+<path d="M150 110C150 145 137 160 137 195V300C137 326 128 341 106 348H150Z M286 612C286 577 299 562 299 527V430C299 404 308 390 330 383H286Z" fill="#aeaeae"/>
+<path d="M150 110C150 145 137 160 137 195V300C137 326 128 341 106 348 M286 612C286 577 299 562 299 527V430C299 404 308 390 330 383" fill="none" stroke="#303030" stroke-width="1.5"/>
+<path d="M150 185V300 M286 537V430" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="6 6"/>
+<g fill="#009447" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M190 51H233V192Q233 196 236 199L246 210Q249 213 249 217V342C225 330 208 305 204 278L203 114Q203 110 200 106L193 97Q190 94 190 90Z"/>
+<path d="M189 377C215 390 229 412 231 435L233 602Q233 606 236 610L245 622Q248 626 248 630V668H203V526Q203 522 200 519L192 511Q189 508 189 504Z"/>
+<path d="M189 285C196 320 220 346 248 359V434C241 399 217 373 189 361Z"/>
+<path d="M190 0H249V23H190Z M188 698H248V722H188Z"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="6 6">
+<path d="M162 0V310 M175 0V330 M162 423V722 M175 405V722"/>
+<path d="M262 0V320 M275 0V307 M262 402V722 M275 416V722"/>
+<path d="M188 0V27 M249 0V180 M188 538V722 M249 632V722"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="1.5">
+<path d="M156 0V105 M140 195V300C140 332 126 355 106 355H0"/>
+<path d="M280 0V299C280 337 296 355 330 355H436"/>
+<path d="M156 722V430C156 392 139 376 106 376H0"/>
+<path d="M280 722V617 M296 527V430C296 398 310 376 330 376H436"/>
+<path d="M0 365.5H106 M330 365.5H436"/>
+</g></svg>

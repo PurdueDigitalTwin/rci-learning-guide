@@ -1,0 +1,39 @@
+.learn-layout.geometry-layout{display:grid;grid-template-columns:minmax(330px,1.15fr) minmax(300px,.85fr);gap:32px;align-items:center}.geometry-layout .map-area{background:#fff;padding:18px 24px;border:1px solid #dce3e9;border-radius:12px}.geometry-map{width:100%;max-width:365px;position:relative;margin:0 auto}.geometry-map>img{display:block;width:100%;height:auto}.geometry-map>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.geometry-layout .lesson-panel{align-self:center}.geometry-layout .playbar{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;border-top:1px solid #e5e9ed;padding-top:15px;margin-top:12px}.geometry-layout .playbar button{min-height:44px}.geometry-layout .map-note{text-align:center;margin:12px 0 0;font-size:13px}.geometry-layout .steps{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.geometry-layout .steps button{border:1px solid #9cb0bf;border-radius:50%;background:#fff;width:42px;height:42px;font:600 17px Arial;cursor:pointer}.geometry-layout .steps button[aria-current]{background:#0966aa;color:white;border-color:#0966aa}.geometry-layout .lesson-tag{font-size:13px;font-weight:bold;color:#0966aa;letter-spacing:.08em}.geometry-layout .lesson-panel h2{font-size:30px}.geometry-layout .lesson-panel p{font-size:18px;line-height:1.65}.geometry-layout .lesson-callout{font-size:15px!important}.geometry-layout .map-topline{margin-bottom:12px}.geometry-layout .lesson-controls{margin-top:22px}.geometry-layout #map-car{filter:drop-shadow(0 1px 1px #0006)}.route-switch{margin-bottom:24px!important}.route-switch button{min-height:58px!important;font-size:19px!important}button:focus-visible{outline:3px solid #ca9c2d;outline-offset:3px}@media(max-width:760px){.learn-layout.geometry-layout{grid-template-columns:1fr;gap:20px}.geometry-map{max-width:310px}.geometry-layout .map-area{padding:14px 10px}.geometry-layout .lesson-panel{padding:22px}.route-switch button{font-size:16px!important}.geometry-layout .map-topline span{display:none}}
+.geometry-layout .map-area{display:flex;flex-direction:column}.geometry-layout .map-topline{order:0}.geometry-layout .playbar{order:1;border-top:0;margin-top:0;margin-bottom:16px;padding-top:0}.geometry-layout .geometry-map{order:2}.geometry-layout .map-note{order:3}.geometry-layout #play-route{color:#fff}.geometry-layout .geometry-map{max-width:320px}
+.learn-layout.geometry-layout{grid-template-columns:minmax(0,2.2fr) minmax(270px,1fr);gap:22px;align-items:stretch}
+.geometry-layout .geometry-map{max-width:none;aspect-ratio:722/436;margin:auto 0}
+.geometry-layout .map-area{padding:18px}
+.geometry-layout .lesson-panel{padding:24px 20px;align-self:center}
+.geometry-layout .lesson-panel h2{font-size:26px}
+.geometry-layout .lesson-panel p{font-size:17px;line-height:1.55}
+.geometry-layout .playbar{justify-content:flex-start;gap:12px;margin-bottom:12px}
+.geometry-layout .playbar #play-route{background:#075d98;color:#fff;border:2px solid #075d98;font-size:19px;font-weight:700;min-width:184px;min-height:52px;padding:12px 20px;border-radius:7px}
+.geometry-layout .playbar #play-route:hover{background:#034773;border-color:#034773}
+.geometry-layout .playbar #replay{background:white;color:#244458;border:1px solid #8b9da9;min-height:50px;font-size:16px;padding:12px 16px}
+.geometry-layout #map-car{filter:drop-shadow(0 1px 1.5px #0009)}
+@media(max-width:950px){.learn-layout.geometry-layout{grid-template-columns:1fr}.geometry-layout .lesson-panel{border-left:0;border-top:1px solid #dce3e9}.geometry-layout .geometry-map{max-width:none}.geometry-layout .map-area{padding:14px}.geometry-layout .map-topline span{display:none}}
+.geometry-layout .geometry-map{width:94%;margin:auto;max-width:none}
+.resource-feature{grid-template-columns:minmax(220px,.65fr) minmax(0,1.5fr)}
+@media(max-width:760px){.resource-feature{grid-template-columns:1fr}}
+.geometry-layout .map-note{font-size:17px;line-height:1.5;color:#344c5c;font-weight:500;margin-top:18px}
+.geometry-layout .map-topline{gap:16px;flex-wrap:wrap}
+.geometry-layout .map-topline span{font-size:17px;color:#344c5c;font-weight:500}
+.geometry-layout .map-topline strong{font-size:18px}
+.route-switch{grid-template-columns:repeat(4,minmax(0,1fr))}
+.why-intro{max-width:850px}.why-explanation{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:32px 0}.why-explanation article{border-top:3px solid #0766aa;padding-top:20px}.why-explanation h2{font-size:1.35rem}.why-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:24px 0}.why-stats div{border-left:3px solid #0766aa;padding:8px 20px}.why-stats strong{display:block;font-size:2.4rem;color:#103759}.why-stats span{display:block}.why-context{max-width:900px;color:#425561;font-size:.9rem}.why-source{margin-top:24px}
+@media(max-width:700px){.route-switch{grid-template-columns:repeat(2,minmax(0,1fr))}.why-explanation,.why-stats{grid-template-columns:1fr;gap:18px}}
+:root{font-size:20px}
+.learn-layout.geometry-layout{grid-template-columns:minmax(0,1.9fr) minmax(330px,1fr)}
+.geometry-layout .lesson-panel h2{font-size:30px;line-height:1.25}
+.geometry-layout .lesson-panel p{font-size:22px;line-height:1.55;color:#344c5c}
+.geometry-layout .lesson-panel .lesson-callout{font-size:19px!important;line-height:1.5}
+.geometry-layout .lesson-tag{font-size:17px}
+.geometry-layout .map-note,.geometry-layout .map-topline span{font-size:19px}
+.geometry-layout .map-topline strong{font-size:20px}
+.geometry-layout .steps button{font-size:20px;width:46px;height:46px}
+.geometry-layout .lesson-controls button{font-size:18px}
+.geometry-layout .playbar #replay,.geometry-layout #route-position{font-size:18px!important}
+.route-switch button{font-size:22px!important}
+.source-note,.micro,.site-footer{font-size:16px}
+@media(max-width:1000px){.learn-layout.geometry-layout{grid-template-columns:1fr}.geometry-layout .lesson-panel{border-left:0;border-top:1px solid #dce3e9}}
+@media(max-width:600px){:root{font-size:18px}.geometry-layout .lesson-panel p{font-size:20px}.route-switch button{font-size:18px!important}.geometry-layout .map-topline span{display:block}.geometry-layout .map-note{font-size:17px}}

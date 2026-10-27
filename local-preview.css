@@ -1,0 +1,15 @@
+/* Local review version. */
+.route-switch,.segmented{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 auto 24px;width:100%}
+.segmented{grid-template-columns:repeat(4,minmax(0,1fr))}
+.route-switch button,.segmented button{min-height:58px;border:2px solid #a5b6c4;background:white;border-radius:6px;font-size:1.05rem;font-weight:700;padding:14px 10px;box-shadow:0 2px 0 #e4e9ee}
+.route-switch button:hover,.segmented button:hover{border-color:#0766aa;background:#edf5fb}
+.route-switch button[aria-pressed=true],.segmented button[aria-pressed=true]{border-color:#0766aa;background:#0766aa;color:white;box-shadow:0 2px 0 #064a7b}
+.road-map{width:100%;height:auto;max-height:none;min-height:0}
+.diagram-labels text{font:600 18px Arial,sans-serif;fill:#536777}
+.diagram-labels .bay-label{font-size:16px;font-weight:400;fill:#344d60}
+.start-label{font:700 18px Arial,sans-serif;fill:#103759}
+.map-note{padding:8px 23px 15px}
+.lesson-panel{padding:24px}.lesson-panel h2{font-size:1.35rem}
+.playbar{flex-wrap:wrap;gap:10px}.playbar>button{border:1px solid #a5b6c4;border-radius:5px;background:#f7f9fb;min-height:40px;padding:9px 12px}.steps button{width:32px;height:32px}
+@media(max-width:1100px){.learn-layout{display:block}.lesson-panel{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px}.lesson-panel .lesson-tag,.lesson-panel h2,.lesson-panel>p{grid-column:1}.lesson-panel .lesson-callout{margin-top:0;margin-bottom:0}.lesson-controls{grid-column:2;grid-row:2 / 5;align-self:end}.lesson-controls .primary{min-width:140px}.lesson-panel h2{margin-bottom:8px}.lesson-panel p{margin-bottom:12px}.map-topline{padding-top:16px}.diagram-labels text{font-size:18px}}
+@media(max-width:600px){.route-switch{gap:7px}.route-switch button,.segmented button{font-size:.93rem;min-height:54px;padding:11px 6px}.segmented{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.lesson-panel{display:flex;padding:20px}.lesson-controls{margin-top:16px}.playbar{justify-content:center}.steps{order:3;flex-basis:100%;justify-content:center}.diagram-labels .bay-label{font-size:18px}}
