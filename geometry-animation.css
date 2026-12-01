@@ -37,3 +37,6 @@
 .source-note,.micro,.site-footer{font-size:16px}
 @media(max-width:1000px){.learn-layout.geometry-layout{grid-template-columns:1fr}.geometry-layout .lesson-panel{border-left:0;border-top:1px solid #dce3e9}}
 @media(max-width:600px){:root{font-size:18px}.geometry-layout .lesson-panel p{font-size:20px}.route-switch button{font-size:18px!important}.geometry-layout .map-topline span{display:block}.geometry-layout .map-note{font-size:17px}}
+.geometry-map.route-hidden #route-halo,.geometry-map.route-hidden #route-track,.geometry-map.route-hidden #route-progress{visibility:hidden}
+.geometry-layout .playbar #toggle-route{background:#fff;color:#244458;border:1px solid #8b9da9;min-height:50px;font-size:17px;padding:10px 14px;border-radius:4px}
+.geometry-layout .playbar #toggle-route:hover{background:#edf5fb}

@@ -1,27 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="436" height="722" viewBox="0 0 436 722" role="img" aria-labelledby="title">
-<title id="title">RCI geometry with smooth median boundaries</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="722" viewBox="0 0 436 722" role="img" aria-labelledby="title desc">
+<title id="title">RCI with two through lanes in each direction and separate turn lanes</title>
+<desc id="desc">A schematic divided highway with two through lanes in each direction and separate turn lanes. Thin dashed white lines distinguish through lanes and turn lanes, following the visual convention of INDOT's public RCI diagram. Solid lines outline the road edges and median islands.</desc>
 <rect width="436" height="722" fill="#fff"/>
-<path d="M150 0H286V299C286 332 298 348 330 348H436V383H330C308 390 299 404 299 430V527C299 562 286 577 286 612V722H150V430C150 399 137 383 106 383H0V348H106C128 341 137 326 137 300V195C137 160 150 145 150 110Z" fill="#aeaeae" stroke="#303030" stroke-width="1.5"/>
-<!-- Same island endpoints, turn pockets and openings; pixel steps replaced by curves. -->
-<!-- Separate right-turn lanes leaving the highway, outside the through lanes. -->
-<path d="M150 110C150 145 137 160 137 195V300C137 326 128 341 106 348H150Z M286 612C286 577 299 562 299 527V430C299 404 308 390 330 383H286Z" fill="#aeaeae"/>
-<path d="M150 110C150 145 137 160 137 195V300C137 326 128 341 106 348 M286 612C286 577 299 562 299 527V430C299 404 308 390 330 383" fill="none" stroke="#303030" stroke-width="1.5"/>
-<path d="M150 185V300 M286 537V430" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="6 6"/>
-<g fill="#009447" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<!-- Local right-turn bays do not add a continuous third through lane. -->
+<path id="pavement" d="M150 0H286V299C286 332 298 348 330 348H436V383H330C310 383 306 406 306 430V527C306 562 286 582 286 612V722H150V430C150 399 137 383 106 383H0V348H106C126 348 130 326 130 300V195C130 160 150 140 150 110Z" fill="#727b81" stroke="#40494e" stroke-width="1.4"/>
+<!-- Reviewed median openings and turn-pocket geometry retained. -->
+<g id="median-islands" fill="#278550" stroke="#f6d874" stroke-width="1.8" stroke-linejoin="round">
 <path d="M190 51H233V192Q233 196 236 199L246 210Q249 213 249 217V342C225 330 208 305 204 278L203 114Q203 110 200 106L193 97Q190 94 190 90Z"/>
 <path d="M189 377C215 390 229 412 231 435L233 602Q233 606 236 610L245 622Q248 626 248 630V668H203V526Q203 522 200 519L192 511Q189 508 189 504Z"/>
 <path d="M189 285C196 320 220 346 248 359V434C241 399 217 373 189 361Z"/>
 <path d="M190 0H249V23H190Z M188 698H248V722H188Z"/>
 </g>
-<g fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="6 6">
-<path d="M162 0V310 M175 0V330 M162 423V722 M175 405V722"/>
-<path d="M262 0V320 M275 0V307 M262 402V722 M275 416V722"/>
-<path d="M188 0V27 M249 0V180 M188 538V722 M249 632V722"/>
+<!-- Educational drawing style: https://www.in.gov/indot/images/J-Turn-Image.PNG
+     Uniform fine dashes are graphical symbols, not construction-scale markings. -->
+<g id="through-lane-separators" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="butt">
+<path id="southbound-divider" d="M171 0V327 M171 405V722"/>
+<path id="northbound-divider" d="M267 0V320 M267 410V722"/>
 </g>
-<g fill="none" stroke="#fff" stroke-width="1.5">
-<path d="M156 0V105 M140 195V300C140 332 126 355 106 355H0"/>
-<path d="M280 0V299C280 337 296 355 330 355H436"/>
-<path d="M156 722V430C156 392 139 376 106 376H0"/>
-<path d="M280 722V617 M296 527V430C296 398 310 376 330 376H436"/>
-<path d="M0 365.5H106 M330 365.5H436"/>
-</g></svg>
+<!-- Turn-lane dividers use the same fine dashed style as the INDOT public illustration.
+     Local right-turn bays retain their existing geometry. -->
+<g id="turn-lane-dividers" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="butt">
+<path id="sb-right-bay-divider" d="M151 110V308"/>
+<path id="nb-right-bay-divider" d="M285 612V414"/>
+<path id="sb-mainline-left-divider" d="M189 90V277"/>
+<path id="nb-uturn-divider" d="M249 217V51"/>
+<path id="sb-uturn-divider" d="M189 505V668"/>
+<path id="nb-mainline-left-divider" d="M249 632V443"/>
+</g>
+<!-- Solid outside edges remain distinct from internal lane separators. -->
+<g id="outside-edge-lines" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round">
+<path d="M153 0V110C153 140 133 160 133 195V300C133 332 126 351 106 351H0"/>
+<path d="M283 0V299C283 336 298 351 330 351H436"/>
+<path d="M153 722V430C153 395 137 380 106 380H0"/>
+<path d="M283 722V612C283 582 303 562 303 527V430C303 400 310 380 330 380H436"/>
+</g>
+<g id="side-road-centrelines" fill="none" stroke="#f6d874" stroke-width="1.5">
+<path d="M0 364H106 M0 367H106 M330 364H436 M330 367H436"/>
+</g>
+<!-- Direction arrows locate the two through lanes without extra text. -->
+<g fill="#fff">
+<path d="M160 610H164V630H168L162 638L156 630H160Z"/>
+<path d="M178 610H182V630H186L180 638L174 630H178Z"/>
+<path d="M256 112H260V92H264L258 84L252 92H256Z"/>
+<path d="M274 112H278V92H282L276 84L270 92H274Z"/>
+</g>
+</svg>
