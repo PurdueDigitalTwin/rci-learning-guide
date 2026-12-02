@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="722" viewBox="0 0 436 722" role="img" aria-labelledby="t d">
+<title id="t">Reduced conflict intersection: base geometry</title>
+<desc id="d">Divided highway running top to bottom with side roads left and right. Two through lanes each way, an outside right-turn lane and a median left-turn lane on each approach, a median U-turn lane and opening beyond the intersection on each side, STOP signs on the side roads and YIELD signs at the left-turn and U-turn exits. Layout follows INDOT's public RCI diagram. Signs are oriented to read upright when the page rotates the drawing to landscape. Road and signs only, no route overlays.</desc>
+<rect width="436" height="722" fill="#fff"/>
+<path id="pavement" d="M149.5 -2V302.5A40 46 0 0 1 109.5 348.5H-2V380.5H109.5A40 46 0 0 1 149.5 426.5V724H286.5V426.5A40 46 0 0 1 326.5 380.5H438V348.5H326.5A40 46 0 0 1 286.5 302.5V-2Z" fill="#bdbdbf" stroke="#231f20" stroke-width="1.6"/>
+<g id="medians" fill="#059348">
+<path id="median-north-end" d="M190 0H248.5V22.5H190Z"/>
+<path id="median-north" d="M190 51H232.5V196L249 214V344.0C228.6 335.9 205.2 302.8 204.0 280.0V111L190 91Z"/>
+<path id="median-centre" d="M189 278.0L188.5 278.0C197.4 319.1 216.8 342.3 247.5 357.3L247.5 446.0C243.3 402.8 222.8 374.8 189.0 361.0Z"/>
+<path id="median-south" d="M246.5 667.5H203.5V524L189 505V374.0L187.5 374.0C216.1 390.4 229.9 413.7 233.0 446.0V604L246.5 623Z"/>
+<path id="median-south-end" d="M189 698H246.5V722H189Z"/>
+</g>
+<g id="lane-lines-dashed" fill="none" stroke="#fff" stroke-width="1.7" stroke-dasharray="5 7">
+<path id="sb-through" d="M175 -4V722"/>
+<path id="nb-through" d="M261.7 -4V722"/>
+<path id="sb-right-turn-dashed" d="M162 -1V208"/>
+<path id="nb-right-turn-dashed" d="M273.2 509V722"/>
+<path id="sb-left-turn-dashed" d="M188.8 -1V197"/>
+<path id="nb-uturn-lane" d="M250 -1V209"/>
+<path id="sb-uturn-lane" d="M187.6 508V722"/>
+<path id="nb-left-turn-dashed" d="M248 520V722"/>
+</g>
+<g id="lane-lines-solid" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+<path id="sb-right-turn-solid" d="M162 217V309"/>
+<path id="nb-right-turn-solid" d="M273.2 415V507"/>
+<path id="sb-left-turn-line" d="M188.5 205V278.0C201.2 337.0 235.8 359.0 294.0 373.0"/>
+<path id="nb-left-turn-line" d="M248 513.5V446.0C241.5 384.7 202.8 354.1 140.0 351.0"/>
+<path id="median-north-outline" d="M204 205V280.0C205.2 302.8 228.6 335.9 250.0 344.0V213.5"/>
+<path id="median-south-outline" d="M233 513.5V446.0C229.9 413.7 216.1 390.4 187.5 374.0V504.5"/>
+<path id="side-road-centrelines" d="M-2 364.5H119.5M317 364.5H438"/>
+</g>
+<g id="direction-arrows" fill="#8a5e3c">
+<path d="M270.5 190V154H268.5L273.5 144L278.5 154H276.5V190Z"/>
+<path d="M159 530V568H157L162 579L167 568H165V530Z"/>
+</g>
+<g id="signs">
+<g><polygon points="125.6,403.5 120.0,409.1 112.0,409.1 106.4,403.5 106.4,395.5 112.0,389.9 120.0,389.9 125.6,395.5" fill="#cd2f31"/><text transform="translate(116 399.5) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff" dy="2.5">STOP</text></g>
+<g><polygon points="328.6,332.0 323.0,337.6 315.0,337.6 309.4,332.0 309.4,324.0 315.0,318.4 323.0,318.4 328.6,324.0" fill="#cd2f31"/><text transform="translate(319 328) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff" dy="2.5">STOP</text></g>
+<g><polygon points="193.5,1.5 193.5,27 215.5,14.2" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="197.0,7.6 197.0,20.9 208.5,14.2" fill="#fff"/><text transform="translate(198.6 14.2) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
+<g><polygon points="192,333.5 192,360 214.7,346.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="195.6,339.9 195.6,353.6 207.4,346.7" fill="#fff"/><text transform="translate(197.3 346.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
+<g><polygon points="222.5,358.7 222.5,384.7 245.3,371.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="226.1,364.9 226.1,378.5 238.0,371.7" fill="#fff"/><text transform="translate(227.8 371.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
+<g><polygon points="222.5,694 222.5,719.5 244,706.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="225.9,700.1 225.9,713.4 237.1,706.7" fill="#fff"/><text transform="translate(227.5 706.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
+</g>
+</svg>

@@ -40,3 +40,5 @@
 .geometry-map.route-hidden #route-halo,.geometry-map.route-hidden #route-track,.geometry-map.route-hidden #route-progress{visibility:hidden}
 .geometry-layout .playbar #toggle-route{background:#fff;color:#244458;border:1px solid #8b9da9;min-height:50px;font-size:17px;padding:10px 14px;border-radius:4px}
 .geometry-layout .playbar #toggle-route:hover{background:#edf5fb}
+
+.geometry-layout #route-status{align-self:center;font-size:17px;font-weight:700;color:#b3261e;min-height:1.4em}
