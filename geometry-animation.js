@@ -76,5 +76,5 @@ document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>setRoute(b.da
 const geometryLearn=learn;
 learn=function(){geometryLearn();const tabs=document.querySelector('.route-switch');const button=document.createElement('button');button.dataset.route='mainline';button.textContent='Mainline left turn';button.setAttribute('aria-pressed',state.route==='mainline');button.onclick=()=>setRoute('mainline');tabs.append(button);document.querySelector('.intro').textContent='Choose a side-road trip or a left turn from the highway, then follow the car.';};
 const originalResources=resources;
-resources=function(){originalResources();const video=document.querySelector('#route-video');video.poster='route-poster-new.png?v=public1030b';video.querySelector('source').src='route-walkthrough-new.webm?v=public1030b';video.load();document.querySelector('a[download]').href='route-walkthrough-new.webm?v=public1030b';};
+resources=function(){originalResources();const video=document.querySelector('#route-video');video.poster='route-poster-new.png?v=indot1202';video.querySelector('source').src='route-walkthrough-new.webm?v=indot1202';video.load();document.querySelector('a[download]').href='route-walkthrough-new.webm?v=indot1202';};
 navigate();
