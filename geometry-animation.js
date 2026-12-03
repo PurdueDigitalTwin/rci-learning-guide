@@ -1,16 +1,18 @@
 'use strict';
-// Route paths follow the lane positions in rci-geometry-indot.svg (portrait coordinates, 436 x 722).
-// Through lanes: x=182, 168.5 (southbound) and 256, 267.5 (northbound). Right-turn lanes: x=156, 280. Median lanes: x=196.5, 241.
-const geoTurn='M420 357H322C296 357 271.5 340 271.5 306';
-const geoBay=geoTurn+'C271.5 270 262 262 258 236C255 216 241 208 241 186V52';
-const geoReturn=geoBay+'Q241 37.5 227 37.5H196Q182 37.5 182 52V100';
-const geoMainStart='M182 15V95C182 115 196.5 118 196.5 140';
-const geoMainLane=geoMainStart+'V276';
+// Route paths follow the lane centres in rci-geometry-indot.svg (portrait coordinates, 436 x 722; the page turns the drawing to landscape).
+// Through lanes: x=182.2, 169.8 (southbound) and 253.8, 266.2 (northbound). Right-turn lanes: x=157.5, 278.5.
+// Median lanes: U-turn x=195 and 241; left-turn x=195 widening to 205 (southbound) and x=241 narrowing to 231 (northbound) as the chevron buffer opens.
+// Solid lane lines: U-turn lane y=273 to 64.5 (northbound side), right-turn lane y=117.5 to 300.5 (southbound side). The car joins each lane before its solid line starts.
+const geoTurn='M420 356.5H392C372 356.5 372 353 352 353H300C280 353 266.2 342 266.2 321';
+const geoBay=geoTurn+'C266.2 303 241 292 241 270V67';
+const geoReturn=geoBay+'V60Q241 44.5 226 44.5H198Q182.2 44.5 182.2 60V62';
+const geoMainStart='M182.2 15V76C182.2 92 195 100 195 118';
+const geoMainLane=geoMainStart+'L205 300';
 Object.assign(paths,{
 left:geoReturn+'V700',
-across:geoReturn+'C182 150 156 150 156 205V306C156 336 140 356.5 112 356.5H22',
+across:geoReturn+'C182.2 82 157.5 94 157.5 118V297C157.5 327 140 353 110 353H85C66 353 66 356.5 46 356.5H22',
 right:geoTurn+'V25',
-mainline:geoMainLane+'C198 300.8 214 328.4 234.7 342C260.9 359 300 372.5 336 372.5H420'
+mainline:geoMainLane+'A76 76 0 0 0 281 376H352C372 376 372 372.5 392 372.5H420'
 });
 const sideRoadSteps=stepsForRoute;
 stepsForRoute=function(){if(state.route!=='mainline')return sideRoadSteps();return [
@@ -20,8 +22,8 @@ stepsForRoute=function(){if(state.route!=='mainline')return sideRoadSteps();retu
 {title:'Turn left onto the side road',text:'When it is safe, follow the marked turn path onto the side road.',callout:'At this example intersection, the mainline left turn does not use the U-turn.'}
 ]};
 let geoDistance=0,geoLastTime=null,geoLength=0,geoStops=[],geoStarts=[];
-// Control points where the car stops or yields before entering highway lanes (portrait coordinates).
-const geoControls={left:[[336,357,'stop'],[212,37.5,'yield']],across:[[336,357,'stop'],[212,37.5,'yield']],right:[[336,357,'stop']],mainline:[[238,344.5,'yield']]};
+// Control points where the car waits: just behind the stop bar or yield line (portrait coordinates).
+const geoControls={left:[[311.3,353,'stop'],[207.8,44.5,'yield']],across:[[311.3,353,'stop'],[207.8,44.5,'yield']],right:[[311.3,353,'stop']],mainline:[[228.7,355.1,'yield']]};
 let geoPauses=[],geoPending=[],geoHold=0,geoLastPause=null;
 function geoNearest(x,y){const p=document.querySelector('#route-track');let best=0,gap=Infinity;for(let d=0;d<=geoLength;d+=.5){const q=p.getPointAtLength(d),e=(q.x-x)**2+(q.y-y)**2;if(e<gap){gap=e;best=d}}return best}
 function geoStatus(text){const el=document.querySelector('#route-status');if(el)el.textContent=text}
@@ -30,7 +32,7 @@ function geoMeasure(d){const p=document.createElementNS('http://www.w3.org/2000/
 function geoLandscape(){
  const ns='http://www.w3.org/2000/svg',box=document.querySelector('.geometry-map'),svg=box.querySelector('svg');
  const group=document.createElementNS(ns,'g');group.setAttribute('transform','translate(722 0) rotate(90)');
- const road=document.createElementNS(ns,'image');road.setAttribute('href','rci-geometry-indot.svg?v=indot1202');road.setAttribute('width','436');road.setAttribute('height','722');group.append(road);
+ const road=document.createElementNS(ns,'image');road.setAttribute('href','rci-geometry-indot.svg?v=indot1202b');road.setAttribute('width','436');road.setAttribute('height','722');group.append(road);
  const label=svg.querySelector('text');label.remove();
  while(svg.firstChild)group.append(svg.firstChild);
  svg.append(group);svg.setAttribute('viewBox','0 0 722 436');
@@ -92,5 +94,6 @@ document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>setRoute(b.da
 const geometryLearn=learn;
 learn=function(){geometryLearn();const tabs=document.querySelector('.route-switch');const button=document.createElement('button');button.dataset.route='mainline';button.textContent='Mainline left turn';button.setAttribute('aria-pressed',state.route==='mainline');button.onclick=()=>setRoute('mainline');tabs.append(button);document.querySelector('.intro').textContent='Choose a side-road trip or a left turn from the highway, then follow the car.';};
 const originalResources=resources;
-resources=function(){originalResources();const video=document.querySelector('#route-video');video.poster='route-poster-new.png?v=indot1202';video.querySelector('source').src='route-walkthrough-new.webm?v=indot1202';video.load();document.querySelector('a[download]').href='route-walkthrough-new.webm?v=indot1202';};
+// The walkthrough video shows the route animation beside the in-cabin simulator recording; its poster is the video's first frame.
+resources=function(){originalResources();const video=document.querySelector('#route-video');video.poster='route-walkthrough-poster.png?v=indot1202c';video.querySelector('source').src='route-walkthrough-new.webm?v=indot1202c';video.querySelector('track').src='route-captions.vtt?v=indot1202c';video.load();document.querySelector('a[download]').href='route-walkthrough-new.webm?v=indot1202c';document.querySelector('.resource-feature .eyebrow').textContent='35-second video';};
 navigate();

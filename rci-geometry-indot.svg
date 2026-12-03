@@ -1,44 +1,189 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="436" height="722" viewBox="0 0 436 722" role="img" aria-labelledby="t d">
 <title id="t">Reduced conflict intersection: base geometry</title>
-<desc id="d">Divided highway running top to bottom with side roads left and right. Two through lanes each way, an outside right-turn lane and a median left-turn lane on each approach, a median U-turn lane and opening beyond the intersection on each side, STOP signs on the side roads and YIELD signs at the left-turn and U-turn exits. Layout follows INDOT's public RCI diagram. Signs are oriented to read upright when the page rotates the drawing to landscape. Road and signs only, no route overlays.</desc>
+<desc id="d">Divided highway with a side road on each side. Each direction has two through lanes separated by a dashed white line, an outside right-turn lane marked with a solid white line before the intersection, a median left-turn lane separated from the through lanes by a chevron buffer between solid white lines, and after the intersection a median U-turn lane marked with a solid white line leading to a U-turn opening. Yellow lines edge the medians and the side-road centre; white lines edge the outside of the road. Stop bars and STOP signs on the side roads; yield lines and YIELD signs at the left-turn and U-turn exits. Markings follow the project's driving-simulator RCI. The drawing is authored in landscape (722 x 436, as shown on the page) inside a group that turns it into this portrait frame; the page turns it back. Road, markings and signs only, no route overlays.</desc>
 <rect width="436" height="722" fill="#fff"/>
-<path id="pavement" d="M149.5 -2V302.5A40 46 0 0 1 109.5 348.5H-2V380.5H109.5A40 46 0 0 1 149.5 426.5V724H286.5V426.5A40 46 0 0 1 326.5 380.5H438V348.5H326.5A40 46 0 0 1 286.5 302.5V-2Z" fill="#bdbdbf" stroke="#231f20" stroke-width="1.6"/>
+<g transform="translate(0 722) rotate(-90)">
+<path id="pavement" d="M-10 161.5L293.5 161.5A44 44 0 0 0 337.5 117.5L337.5 85C337.5 70 341.5 68 341.5 52L341.5 -3L373.5 -3L373.5 52C373.5 68 377.5 70 377.5 85L377.5 105.5A44 44 0 0 0 421.5 149.5L609 149.5L645 161.5L725 161.5L725 274.5L421.5 274.5A44 44 0 0 0 377.5 318.5L377.5 351C377.5 366 373.5 368 373.5 384L373.5 439L341.5 439L341.5 384C341.5 368 337.5 366 337.5 351L337.5 330.5A44 44 0 0 0 293.5 286.5L106 286.5L70 274.5L-10 274.5Z" fill="#bdbdbf" stroke="#231f20" stroke-width="1.6"/>
+<g id="hatching" fill="none" stroke="#f5b300" stroke-width="1">
+<path d="M366.6 244.4L393.3 217.7"/>
+<path d="M348.4 191.6L321.7 218.3"/>
+<path d="M372 245.5L397 220.5"/>
+<path d="M343 190.5L318 215.5"/>
+<path d="M379.1 244.9L397 227"/>
+<path d="M335.9 191.1L318 209"/>
+<path d="M386.7 243.8L397 233.5"/>
+<path d="M328.3 192.2L318 202.5"/>
+<path d="M394.4 242.6L397 240"/>
+<path d="M320.6 193.4L318 196"/>
+<path d="M663 208L669.5 214.5"/>
+<path d="M52 228L45.5 221.5"/>
+<path d="M656.5 208L669.5 221"/>
+<path d="M58.5 228L45.5 215"/>
+<path d="M650 208L669.4 227.4"/>
+<path d="M65 228L45.6 208.6"/>
+<path d="M643.5 208L667.4 231.9"/>
+<path d="M71.5 228L47.6 204.1"/>
+<path d="M642.5 213.5L663.3 234.3"/>
+<path d="M72.5 222.5L51.7 201.7"/>
+<path d="M642.5 220L657 234.5"/>
+<path d="M72.5 216L58 201.5"/>
+<path d="M642.5 226.5L650.5 234.5"/>
+<path d="M72.5 209.5L64.5 201.5"/>
+<path d="M642.5 233L644 234.5"/>
+<path d="M72.5 203L71 201.5"/>
+<path d="M355.2 71.8L359.2 67.8"/>
+<path d="M359.8 364.2L355.8 368.2"/>
+<path d="M353.5 80.5L360.2 73.8"/>
+<path d="M361.5 355.5L354.8 362.2"/>
+<path d="M352.6 88.4L361.4 79.6"/>
+<path d="M362.4 347.6L353.6 356.4"/>
+<path d="M352.5 95.5L362.2 85.8"/>
+<path d="M362.5 340.5L352.8 350.2"/>
+<path d="M356 99L362.5 92.5"/>
+<path d="M359 337L352.5 343.5"/>
+</g>
 <g id="medians" fill="#059348">
-<path id="median-north-end" d="M190 0H248.5V22.5H190Z"/>
-<path id="median-north" d="M190 51H232.5V196L249 214V344.0C228.6 335.9 205.2 302.8 204.0 280.0V111L190 91Z"/>
-<path id="median-centre" d="M189 278.0L188.5 278.0C197.4 319.1 216.8 342.3 247.5 357.3L247.5 446.0C243.3 402.8 222.8 374.8 189.0 361.0Z"/>
-<path id="median-south" d="M246.5 667.5H203.5V524L189 505V374.0L187.5 374.0C216.1 390.4 229.9 413.7 233.0 446.0V604L246.5 623Z"/>
-<path id="median-south-end" d="M189 698H246.5V722H189Z"/>
+<path id="median-east" d="M667.5 192.5L641.9 192.5L611.4 203.5L606.5 203.5L422 213.5A67.5 67.5 0 0 0 392 220.5C383.9 224.5 379 242.9 389 241.4L449 232.5L645.5 232.5A22 20 0 0 0 667.5 212.5Z"/>
+<path id="median-west" d="M47.5 243.5L73.1 243.5L103.6 232.5L108.5 232.5L293 222.5A67.5 67.5 0 0 0 323 215.5C331.1 211.5 336 193.1 326 194.6L266 203.5L69.5 203.5A22 20 0 0 0 47.5 223.5Z"/>
+<path id="median-far-east" d="M725 192.5L691.5 192.5Q687.5 192.5 687.5 196.5L687.5 239.5Q687.5 243.5 691.5 243.5L725 243.5Z"/>
+<path id="median-far-west" d="M-10 243.5L23.5 243.5Q27.5 243.5 27.5 239.5L27.5 196.5Q27.5 192.5 23.5 192.5L-10 192.5Z"/>
 </g>
-<g id="lane-lines-dashed" fill="none" stroke="#fff" stroke-width="1.7" stroke-dasharray="5 7">
-<path id="sb-through" d="M175 -4V722"/>
-<path id="nb-through" d="M261.7 -4V722"/>
-<path id="sb-right-turn-dashed" d="M162 -1V208"/>
-<path id="nb-right-turn-dashed" d="M273.2 509V722"/>
-<path id="sb-left-turn-dashed" d="M188.8 -1V197"/>
-<path id="nb-uturn-lane" d="M250 -1V209"/>
-<path id="sb-uturn-lane" d="M187.6 508V722"/>
-<path id="nb-left-turn-dashed" d="M248 520V722"/>
+<g id="islands" fill="#e3e1db" stroke="#8d8d8d" stroke-width=".6" stroke-linejoin="round">
+<path id="north-splitter-island" d="M354.5 101L354.5 142.6A3 3 0 0 0 360.5 142.6L360.5 101A3 3 0 0 0 354.5 101Z"/>
+<path id="south-splitter-island" d="M360.5 335L360.5 293.4A3 3 0 0 0 354.5 293.4L354.5 335A3 3 0 0 0 360.5 335Z"/>
+<path id="centre-island" d="M369.7 190.5L412.8 190.5Q418.3 190.7 415.8 196.7A84.5 84.5 0 0 0 345.3 245.5L302.2 245.5Q296.7 245.3 299.2 239.3A84.5 84.5 0 0 0 369.7 190.5Z"/>
 </g>
-<g id="lane-lines-solid" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
-<path id="sb-right-turn-solid" d="M162 217V309"/>
-<path id="nb-right-turn-solid" d="M273.2 415V507"/>
-<path id="sb-left-turn-line" d="M188.5 205V278.0C201.2 337.0 235.8 359.0 294.0 373.0"/>
-<path id="nb-left-turn-line" d="M248 513.5V446.0C241.5 384.7 202.8 354.1 140.0 351.0"/>
-<path id="median-north-outline" d="M204 205V280.0C205.2 302.8 228.6 335.9 250.0 344.0V213.5"/>
-<path id="median-south-outline" d="M233 513.5V446.0C229.9 413.7 216.1 390.4 187.5 374.0V504.5"/>
-<path id="side-road-centrelines" d="M-2 364.5H119.5M317 364.5H438"/>
+<g id="white-lines" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+<path id="wb-edge-line-west" d="M-10 163.5L293.5 163.5A46 46 0 0 0 339.5 117.5L339.5 85C339.5 70 343.5 68 343.5 52L343.5 -3"/>
+<path id="eb-edge-line-east" d="M725 272.5L421.5 272.5A46 46 0 0 0 375.5 318.5L375.5 351C375.5 366 371.5 368 371.5 384L371.5 439"/>
+<path id="wb-edge-line-east" d="M371.5 -3L371.5 52C371.5 68 375.5 70 375.5 85L375.5 105.5A46 46 0 0 0 421.5 151.5L609 151.5L645 163.5L725 163.5"/>
+<path id="eb-edge-line-west" d="M343.5 439L343.5 384C343.5 368 339.5 366 339.5 351L339.5 330.5A46 46 0 0 0 293.5 284.5L106 284.5L70 272.5L-10 272.5"/>
+<path id="wb-right-turn-lane-line" d="M604.5 163.5L421.5 163.5"/>
+<path id="eb-right-turn-lane-line" d="M110.5 272.5L293.5 272.5"/>
+<path id="wb-buffer-outer-line" d="M606.5 188.5L368.4 188.5"/>
+<path id="eb-buffer-outer-line" d="M108.5 247.5L346.6 247.5"/>
+<path id="wb-buffer-inner-line" d="M606.5 188.5L422 198.5A82.5 82.5 0 0 0 346.6 247.5"/>
+<path id="eb-buffer-inner-line" d="M108.5 247.5L293 237.5A82.5 82.5 0 0 0 368.4 188.5"/>
+<path id="eb-uturn-lane-line" d="M449 247.5L657.5 247.5A28 26 0 0 0 685.5 221.5L685.5 191.5"/>
+<path id="wb-uturn-lane-line" d="M266 188.5L57.5 188.5A28 26 0 0 0 29.5 214.5L29.5 244.5"/>
+<path d="M603.5 193.1L596.4 193.1Q593.6 193.1 593.6 195.9"/>
+<path d="M111.5 242.9L118.6 242.9Q121.4 242.9 121.4 240.1"/>
+<path d="M547.5 196.1L540.4 196.1Q537.6 196.1 537.6 198.9"/>
+<path d="M167.5 239.9L174.6 239.9Q177.4 239.9 177.4 237.1"/>
+<path d="M491.5 199.1L484.4 199.1Q481.6 199.1 481.6 201.9"/>
+<path d="M223.5 236.9L230.6 236.9Q233.4 236.9 233.4 234.1"/>
+<path d="M435.5 202.2L428.4 202.2Q425.6 202.2 425.6 205"/>
+<path d="M279.5 233.8L286.6 233.8Q289.4 233.8 289.4 231"/>
+<path d="M262.5 192.4L255.8 192.4C252.1 192.4 252.1 197.6 255.8 197.6"/>
+<path d="M452.5 243.6L459.2 243.6C462.9 243.6 462.9 238.4 459.2 238.4"/>
+<path d="M213.5 192.4L206.8 192.4C203.1 192.4 203.1 197.6 206.8 197.6"/>
+<path d="M501.5 243.6L508.2 243.6C511.9 243.6 511.9 238.4 508.2 238.4"/>
+<path d="M164.5 192.4L157.8 192.4C154.1 192.4 154.1 197.6 157.8 197.6"/>
+<path d="M550.5 243.6L557.2 243.6C560.9 243.6 560.9 238.4 557.2 238.4"/>
+<path d="M113.5 192.4L106.8 192.4C103.1 192.4 103.1 197.6 106.8 197.6"/>
+<path d="M601.5 243.6L608.2 243.6C611.9 243.6 611.9 238.4 608.2 238.4"/>
+<path d="M438.5 159.9L431.4 159.9Q428.6 159.9 428.6 157.1"/>
+<path d="M276.5 276.1L283.6 276.1Q286.4 276.1 286.4 278.9"/>
+<path d="M348.4 105.5L348.4 112.6Q348.4 115.4 345.6 115.4"/>
+<path d="M366.6 330.5L366.6 323.4Q366.6 320.6 369.4 320.6"/>
 </g>
-<g id="direction-arrows" fill="#8a5e3c">
-<path d="M270.5 190V154H268.5L273.5 144L278.5 154H276.5V190Z"/>
-<path d="M159 530V568H157L162 579L167 568H165V530Z"/>
+<g id="through-lane-dashes" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3.5 10.5">
+<path id="wb-through-dashes-approach" d="M430 176L725 176"/>
+<path id="eb-through-dashes-approach" d="M285 260L-10 260"/>
+<path id="wb-through-dashes-departure" d="M272 176L-10 176"/>
+<path id="eb-through-dashes-departure" d="M443 260L725 260"/>
+</g>
+<g id="buffer-chevrons" fill="none" stroke="#fff" stroke-width="1">
+<path d="M424.4 189L429.6 193.4L424.4 197.9"/>
+<path d="M290.6 247L285.4 242.6L290.6 238.1"/>
+<path d="M435.4 189L440.6 193.1L435.4 197.3"/>
+<path d="M279.6 247L274.4 242.9L279.6 238.7"/>
+<path d="M446.4 189L451.6 192.8L446.4 196.7"/>
+<path d="M268.6 247L263.4 243.2L268.6 239.3"/>
+<path d="M457.4 189L462.6 192.5L457.4 196.1"/>
+<path d="M257.6 247L252.4 243.5L257.6 239.9"/>
+<path d="M468.4 189L473.6 192.2L468.4 195.5"/>
+<path d="M246.6 247L241.4 243.8L246.6 240.5"/>
+<path d="M479.4 189L484.6 191.9L479.4 194.9"/>
+<path d="M235.6 247L230.4 244.1L235.6 241.1"/>
+<path d="M490.4 189L495.6 191.6L490.4 194.3"/>
+<path d="M224.6 247L219.4 244.4L224.6 241.7"/>
+<path d="M501.7 189L506.3 191.3L501.7 193.7"/>
+<path d="M213.3 247L208.7 244.7L213.3 242.3"/>
+<path d="M512.9 189L517.1 191L512.9 193.1"/>
+<path d="M202.1 247L197.9 245L202.1 242.9"/>
+<path d="M524.2 189L527.8 190.7L524.2 192.5"/>
+<path d="M190.8 247L187.2 245.3L190.8 243.5"/>
+<path d="M535.4 189L538.6 190.4L535.4 191.9"/>
+<path d="M179.6 247L176.4 245.6L179.6 244.1"/>
+<path d="M546.7 189L549.3 190.1L546.7 191.2"/>
+<path d="M168.3 247L165.7 245.9L168.3 244.8"/>
+<path d="M557.9 189L560.1 189.8L557.9 190.6"/>
+<path d="M157.1 247L154.9 246.2L157.1 245.4"/>
+<path d="M569.2 189L570.8 189.5L569.2 190"/>
+<path d="M145.8 247L144.2 246.5L145.8 246"/>
+</g>
+<g id="stop-bars" fill="none" stroke="#fff" stroke-width="3.4">
+<path id="north-stop-bar" d="M336.3 136L351.8 136"/>
+<path id="south-stop-bar" d="M378.7 300L363.2 300"/>
+</g>
+<g id="yield-lines-and-arrowheads" fill="#fff">
+<path d="M671.1 196.5L673.9 196.5L672.5 199.7Z"/>
+<path d="M43.9 239.5L41.1 239.5L42.5 236.3Z"/>
+<path d="M674.5 196.5L677.3 196.5L675.9 199.7Z"/>
+<path d="M40.5 239.5L37.7 239.5L39.1 236.3Z"/>
+<path d="M678 196.5L680.8 196.5L679.4 199.7Z"/>
+<path d="M37 239.5L34.2 239.5L35.6 236.3Z"/>
+<path d="M681.5 196.5L684.2 196.5L682.8 199.7Z"/>
+<path d="M33.5 239.5L30.8 239.5L32.2 236.3Z"/>
+<path d="M364.1 240.4L362.2 239.1L365 237.2Z"/>
+<path d="M350.9 195.6L352.8 196.9L350 198.8Z"/>
+<path d="M361.7 238.8L359.8 237.5L362.6 235.5Z"/>
+<path d="M353.3 197.2L355.2 198.5L352.4 200.5Z"/>
+<path d="M359.3 237.1L357.4 235.8L360.2 233.8Z"/>
+<path d="M355.7 198.9L357.6 200.2L354.8 202.2Z"/>
+<path d="M357 235.5L355.1 234.1L357.8 232.2Z"/>
+<path d="M358 200.5L359.9 201.9L357.2 203.8Z"/>
+<path d="M596.1 195.7L591.1 195.7L593.6 200.1Z"/>
+<path d="M118.9 240.3L123.9 240.3L121.4 235.9Z"/>
+<path d="M540.1 198.7L535.1 198.7L537.6 203.1Z"/>
+<path d="M174.9 237.3L179.9 237.3L177.4 232.9Z"/>
+<path d="M484.1 201.7L479.1 201.7L481.6 206.1Z"/>
+<path d="M230.9 234.3L235.9 234.3L233.4 229.9Z"/>
+<path d="M428.1 204.8L423.1 204.8L425.6 209.2Z"/>
+<path d="M286.9 231.2L291.9 231.2L289.4 226.8Z"/>
+<path d="M255.4 195.1L255.4 200.1L259.9 197.6Z"/>
+<path d="M459.6 240.9L459.6 235.9L455.1 238.4Z"/>
+<path d="M206.4 195.1L206.4 200.1L210.9 197.6Z"/>
+<path d="M508.6 240.9L508.6 235.9L504.1 238.4Z"/>
+<path d="M157.4 195.1L157.4 200.1L161.9 197.6Z"/>
+<path d="M557.6 240.9L557.6 235.9L553.1 238.4Z"/>
+<path d="M106.4 195.1L106.4 200.1L110.9 197.6Z"/>
+<path d="M608.6 240.9L608.6 235.9L604.1 238.4Z"/>
+<path d="M431.1 157.3L426.1 157.3L428.6 152.9Z"/>
+<path d="M283.9 278.7L288.9 278.7L286.4 283.1Z"/>
+<path d="M345.8 112.9L345.8 117.9L341.4 115.4Z"/>
+<path d="M369.2 323.1L369.2 318.1L373.6 320.6Z"/>
+</g>
+<g id="yellow-lines" fill="none" stroke="#f5b300" stroke-width="1.5" stroke-linejoin="round">
+<path id="median-outline-east" d="M669.5 190.5L641.5 190.5L611 201.5L606.5 201.5L422 211.5A69.5 69.5 0 0 0 367 238.5Q363.1 245.1 370.3 245.5L375 245.5L449 234.5L661.5 234.5A8 8 0 0 0 669.5 226.5Z"/>
+<path id="median-outline-west" d="M45.5 245.5L73.5 245.5L104 234.5L108.5 234.5L293 224.5A69.5 69.5 0 0 0 348 197.5Q351.9 190.9 344.7 190.5L340 190.5L266 201.5L53.5 201.5A8 8 0 0 0 45.5 209.5Z"/>
+<path id="wb-median-edge-far-east" d="M725 190.5L687.5 190.5"/>
+<path id="eb-median-edge-far-west" d="M-10 245.5L27.5 245.5"/>
+<path id="eb-median-edge-far-east" d="M725 245.5L687.5 245.5"/>
+<path id="wb-median-edge-far-west" d="M-10 190.5L27.5 190.5"/>
+</g>
+<g id="side-road-centre-lines" fill="none" stroke="#f5b300" stroke-width="1.2" stroke-linejoin="round">
+<path id="north-side-road-centre-line" d="M356.2 -3L356.2 60C356.2 74 352.5 78 352.5 92L352.5 143A5 5 0 0 0 362.5 143L362.5 92C362.5 78 358.8 74 358.8 60L358.8 -3"/>
+<path id="south-side-road-centre-line" d="M358.8 439L358.8 376C358.8 362 362.5 358 362.5 344L362.5 293A5 5 0 0 0 352.5 293L352.5 344C352.5 358 356.2 362 356.2 376L356.2 439"/>
 </g>
 <g id="signs">
-<g><polygon points="125.6,403.5 120.0,409.1 112.0,409.1 106.4,403.5 106.4,395.5 112.0,389.9 120.0,389.9 125.6,395.5" fill="#cd2f31"/><text transform="translate(116 399.5) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff" dy="2.5">STOP</text></g>
-<g><polygon points="328.6,332.0 323.0,337.6 315.0,337.6 309.4,332.0 309.4,324.0 315.0,318.4 323.0,318.4 328.6,324.0" fill="#cd2f31"/><text transform="translate(319 328) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff" dy="2.5">STOP</text></g>
-<g><polygon points="193.5,1.5 193.5,27 215.5,14.2" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="197.0,7.6 197.0,20.9 208.5,14.2" fill="#fff"/><text transform="translate(198.6 14.2) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
-<g><polygon points="192,333.5 192,360 214.7,346.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="195.6,339.9 195.6,353.6 207.4,346.7" fill="#fff"/><text transform="translate(197.3 346.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
-<g><polygon points="222.5,358.7 222.5,384.7 245.3,371.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="226.1,364.9 226.1,378.5 238.0,371.7" fill="#fff"/><text transform="translate(227.8 371.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
-<g><polygon points="222.5,694 222.5,719.5 244,706.7" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="225.9,700.1 225.9,713.4 237.1,706.7" fill="#fff"/><text transform="translate(227.5 706.7) rotate(-90)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.6" fill="#e52328" dy=".9">YIELD</text></g>
+<g><polygon points="332.1,120 326.5,125.6 318.5,125.6 312.9,120 312.9,112 318.5,106.4 326.5,106.4 332.1,112" fill="#cd2f31"/><text x="322.5" y="118.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff">STOP</text></g>
+<g><polygon points="402.1,324 396.5,329.6 388.5,329.6 382.9,324 382.9,316 388.5,310.4 396.5,310.4 402.1,316" fill="#cd2f31"/><text x="392.5" y="322.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7" fill="#fff">STOP</text></g>
+<g><polygon points="691.8,197 714.2,197 703,216.4" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="697.1,200.1 708.9,200.1 703,210.2" fill="#fff"/><text x="703" y="202.3" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.3" fill="#e52328">YIELD</text></g>
+<g><polygon points="2.3,219.5 24.7,219.5 13.5,238.9" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="7.6,222.6 19.4,222.6 13.5,232.7" fill="#fff"/><text x="13.5" y="224.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.3" fill="#e52328">YIELD</text></g>
+<g><polygon points="393.3,220.5 414.7,220.5 404,239" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="398.4,223.4 409.6,223.4 404,233.1" fill="#fff"/><text x="404" y="225.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.2" fill="#e52328">YIELD</text></g>
+<g><polygon points="304.8,198.5 326.2,198.5 315.5,217" fill="#e52328" stroke="#f6d7cf" stroke-width="1" stroke-linejoin="round"/><polygon points="309.9,201.4 321.1,201.4 315.5,211.1" fill="#fff"/><text x="315.5" y="203.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="2.2" fill="#e52328">YIELD</text></g>
+</g>
 </g>
 </svg>

@@ -13,8 +13,9 @@
 .geometry-layout #map-car{filter:drop-shadow(0 1px 1.5px #0009)}
 @media(max-width:950px){.learn-layout.geometry-layout{grid-template-columns:1fr}.geometry-layout .lesson-panel{border-left:0;border-top:1px solid #dce3e9}.geometry-layout .geometry-map{max-width:none}.geometry-layout .map-area{padding:14px}.geometry-layout .map-topline span{display:none}}
 .geometry-layout .geometry-map{width:94%;margin:auto;max-width:none}
-.resource-feature{grid-template-columns:minmax(220px,.65fr) minmax(0,1.5fr)}
-@media(max-width:760px){.resource-feature{grid-template-columns:1fr}}
+.resource-feature{grid-template-columns:230px minmax(0,1fr);gap:24px;padding:24px}
+.resource-feature h2{font-size:1.4rem;line-height:1.25;text-wrap:balance}
+@media(max-width:900px){.resource-feature{grid-template-columns:1fr}}
 .geometry-layout .map-note{font-size:17px;line-height:1.5;color:#344c5c;font-weight:500;margin-top:18px}
 .geometry-layout .map-topline{gap:16px;flex-wrap:wrap}
 .geometry-layout .map-topline span{font-size:17px;color:#344c5c;font-weight:500}
